@@ -46,7 +46,7 @@ I build and run production AI systems end to end, from data model and API to UI,
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-### Open source and selected work
+### Open source
 
 | Project | What it is |
 |---|---|
