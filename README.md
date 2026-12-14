@@ -53,7 +53,6 @@ I build and run production AI systems end to end, from data model and API to UI,
 | [agent-skills](https://github.com/msohailse/agent-skills) | Skill for AI coding agents that migrates a Node.js/Express codebase to TypeScript one file at a time, with no build step |
 | [TypeScript Node.js starter](https://github.com/msohailse/TypeScript-NodeJs-Yarn-With-Abstract-Controller) | Abstract-controller setup in TypeScript that runs as a normal server or serverless on AWS Lambda |
 | [Incident reporting system](https://github.com/msohailse/incident-reporting-system) | Java, JPA and PostgreSQL app built test-first, with CI, coverage and quality gates |
-| [Pension calculator](https://github.com/msohailse/pakistan-pension-calculator) | Pakistan pension calculator with inflation adjustments, step-up contributions and multi-language support |
 | [PySummarize](https://github.com/msohailse/PySummarize) | ML-based Python code summarization with a Transformer architecture |
 | [Token merging for visual document retrieval](https://github.com/msohailse/Static-vs-Dynamic-Token-Merging-for-Visual-Document-Retrieval) | Research comparing static and dynamic token merging |
 | [js-algorithms](https://github.com/msohailse/js-algorithms) | LeetCode and Codility problem solutions in JavaScript |
