@@ -61,4 +61,4 @@ I build and run production AI systems end to end, from data model and API to UI,
 
 **UiT The Arctic University of Norway**, MSc Computer Science · **University of Florence**, MSc Software: Science and Technology · **Riphah International University**, BSc Computer Software Engineering
 
-📍 Based in Italy & Norway (EU) · open to select engagements across Norway and Europe (remote / hybrid)
+📍 Based in Italy · open to select engagements across Europe and to remote roles in the US
